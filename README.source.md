@@ -1,0 +1,67 @@
+# Christmas World Pack
+
+**Summary:** Christmas on the newest Minecraft: start in midwinter, build snowmen and a warm cabin, and get ready before the thaw.
+
+Every new world starts in the middle of winter. Snow settles under the trees, your chests dress up for Christmas, and the seasons turn as you play. Roll snowballs into real snowmen, find a good spot in the new landscapes, furnish a cabin and keep your pets close. Made for the newest Minecraft versions, where most Christmas mods aren't available yet.
+
+![The Christmas loading screen: a snowy clearing at sunset with a lit Christmas tree, presents and a log cabin](https://wiki.mycelium-gg.org/darkmode/img/christmas-loading.png)
+
+## Winter and Christmas
+
+- **Serene Seasons**: real seasons, and every new world starts in midwinter
+- **Snowman**: roll snowballs through the snow and build real snowmen with coal eyes, a carrot nose, a scarf and a top hat
+- **Snow Under Trees**: snow settles under trees, not just around them
+- **Hendrix's Better Christmas Chests**: chests in Christmas wrapping
+- **Dark Mode**: a winter look for every menu and a Christmas loading screen
+- **Ender Christmas Plus**: Christmas ender chests (26.1.2, NeoForge and Fabric)
+- **Comforts**: sleeping bags and hammocks for long trips (26.1.2 and 26.2, NeoForge and Fabric)
+- **Chimes**: wind chimes for your porch (26.1.2 and 26.2)
+
+![A snowman with a top hat and a red scarf in falling snow](https://raw.githubusercontent.com/MyCelium-GG/Snowman/2f55400c9300/docs/img/shots/snowman.png)
+
+## A home worth coming back to
+
+- **Macaw's Furniture, Doors, Windows, Roofs and Paths**: everything a cozy cabin needs
+- **Terralith and Towns and Towers**: new landscapes and villages to explore
+- **Waystones**: teleport between waystones you've found, so you always get home
+- **JourneyMap**: a minimap and a full world map
+- **Sophisticated Backpacks**: room for everything you collect on the way (NeoForge)
+
+## Your pets for the winter
+
+- **Better Pets**: name your pets, call them to you and find them anywhere. Every pet gets its own page in a pet book, with a snowy Winter cover until mid-January. Knit your dog or cat a scarf, and let your dog sleep on your bed
+
+![The pet book in its Winter cover: a wolf in a red scarf on the left page, his hearts, whereabouts, scarf and food on the right](https://wiki.mycelium-gg.org/betterpets/img/book-page.png?v=140)
+
+## Less hassle
+
+- **JEI**: every recipe and every use of an item, searchable
+- **Jade**: see what block or mob you're looking at
+- **AppleSkin**: hunger and saturation shown on food and the hunger bar
+- **Mouse Tweaks**: drag and scroll items between slots
+- **GraveStone**: your items wait in a grave when you die (NeoForge)
+- **Auto Block Refiller**: when a stack in your hand runs out, the next one from your inventory slides in
+- **Better Librarians**: search every librarian's books and prices
+- **Item Highlighter**: give an item a color and it glows in every inventory
+- **Instant XP**: experience goes straight to you
+- **Anvil XP Cost Calculator**: see what an anvil costs before you pay
+- **Brewing Plus**: pick any potion on the brewing stand and see its full recipe
+
+## Atmosphere and performance
+
+- **AmbientSounds**: wind, birds and water around you
+- **Sound Physics Remastered**: sounds echo in caves and fade behind walls
+- **Particular**: falling leaves, splashes and fireflies
+- **Sodium**: much faster rendering
+
+## Good to know
+
+- **Minecraft versions:** 26.1.2, 26.2 and 26.3
+- **Loaders:** NeoForge, Fabric and Forge. NeoForge has the most complete pack. Fabric doesn't have Sophisticated Backpacks or GraveStone. Forge is the smallest (20 to 21 mods), because many of these mods aren't on Forge for 26.x
+- **Install:** from the CurseForge app, pick the file for your version and loader
+- **Midwinter start:** only for new worlds. The seasons keep turning as you play, so winter won't last forever
+- **Multiplayer:** works in singleplayer and on a server that runs the same mods
+- **MyCelium mods:** need the Mycel library, which is already included in the pack
+- **Mod list:** 39 to 43 mods on NeoForge and Fabric depending on version, see the files tab for the full list
+
+Made by MyCelium. Questions or ideas? Join the Discord.
