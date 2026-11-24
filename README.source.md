@@ -9,10 +9,12 @@ Every new world starts in the middle of winter. Snow settles under the trees, yo
 ## Winter and Christmas
 
 - **Serene Seasons**: real seasons, and every new world starts in midwinter
-- **Snowman**: roll snowballs through the snow and build real snowmen with coal eyes, a carrot nose, a scarf and a top hat
+- **Snowman**: roll snowballs through the snow and build real snowmen with coal eyes, a carrot nose, a scarf, fairy lights and a Santa hat. Hit one and it throws a snowball back
+- **Christmas Presents**: wrap gifts in a present you design yourself, from the paper and ribbon to the bow, write who it is for, and unwrap it by hand
 - **Snow Under Trees**: snow settles under trees, not just around them
 - **Hendrix's Better Christmas Chests**: chests in Christmas wrapping
 - **Dark Mode**: a winter look for every menu and a Christmas loading screen
+- **Snow! Real Magic**: snow piles up on fences, slabs and plants, and you can build with snow (26.1.2, NeoForge)
 - **Ender Christmas Plus**: Christmas ender chests (26.1.2, NeoForge and Fabric)
 - **Comforts**: sleeping bags and hammocks for long trips (26.1.2 and 26.2, NeoForge and Fabric)
 - **Chimes**: wind chimes for your porch (26.1.2 and 26.2)
@@ -57,11 +59,11 @@ Every new world starts in the middle of winter. Snow settles under the trees, yo
 ## Good to know
 
 - **Minecraft versions:** 26.1.2, 26.2 and 26.3
-- **Loaders:** NeoForge, Fabric and Forge. NeoForge has the most complete pack. Fabric doesn't have Sophisticated Backpacks or GraveStone. Forge is the smallest (20 to 21 mods), because many of these mods aren't on Forge for 26.x
+- **Loaders:** NeoForge, Fabric and Forge. NeoForge has the most complete pack. Fabric doesn't have Sophisticated Backpacks or GraveStone. Forge is the smallest (21 to 22 mods), because many of these mods aren't on Forge for 26.x
 - **Install:** from the CurseForge app, pick the file for your version and loader
 - **Midwinter start:** only for new worlds. The seasons keep turning as you play, so winter won't last forever
 - **Multiplayer:** works in singleplayer and on a server that runs the same mods
 - **MyCelium mods:** need the Mycel library, which is already included in the pack
-- **Mod list:** 39 to 43 mods on NeoForge and Fabric depending on version, see the files tab for the full list
+- **Mod list:** 40 to 46 mods on NeoForge and Fabric depending on version, see the files tab for the full list
 
 Made by MyCelium. Questions or ideas? Join the Discord.

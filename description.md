@@ -19,7 +19,7 @@
 
 ![Winter and Christmas](https://raw.githubusercontent.com/MyCelium-GG/Christmas-World-Pack/main/docs/img/banners/winter-and-christmas.svg)
 
-<img src="https://raw.githubusercontent.com/MyCelium-GG/Christmas-World-Pack/main/docs/img/banners/winter-and-christmas-box.svg" alt="Serene Seasons: Real seasons, and every new world starts in midwinter Snowman: Roll snowballs through the snow and build real snowmen with coal eyes, a carrot nose, a scarf and a top hat Snow Under Trees: Snow settles under trees, not just around them Hendrix's Better Christmas Chests: Chests in Christmas wrapping Dark Mode: A winter look for every menu and a Christmas loading screen Ender Christm" width="100%">
+<img src="https://raw.githubusercontent.com/MyCelium-GG/Christmas-World-Pack/main/docs/img/banners/winter-and-christmas-box.svg" alt="Serene Seasons: Real seasons, and every new world starts in midwinter Snowman: Roll snowballs through the snow and build real snowmen with coal eyes, a carrot nose, a scarf, fairy lights and a Santa hat. Hit one and it throws a snowball back Christmas Presents: Wrap gifts in a present you design yourself, from the paper and ribbon to the bow, write who it is for, and unwrap it by hand Snow Under T" width="100%">
 
 ![A snowman with a top hat and a red scarf in falling snow](https://raw.githubusercontent.com/MyCelium-GG/Snowman/2f55400c9300/docs/img/shots/snowman.png)
 
@@ -43,4 +43,4 @@
 
 ![Good to know](https://raw.githubusercontent.com/MyCelium-GG/Christmas-World-Pack/main/docs/img/banners/good-to-know.svg)
 
-<img src="https://raw.githubusercontent.com/MyCelium-GG/Christmas-World-Pack/main/docs/img/banners/good-to-know-box.svg" alt="Minecraft versions: 26.1.2, 26.2 and 26.3 Loaders: NeoForge, Fabric and Forge. NeoForge has the most complete pack. Fabric doesn't have Sophisticated Backpacks or GraveStone. Forge is the smallest (20 to 21 mods), because many of these mods aren't on Forge for 26.x Install: From the CurseForge app, pick the file for your version and loader Midwinter start: Only for new worlds. The seasons keep tur" width="100%">
+<img src="https://raw.githubusercontent.com/MyCelium-GG/Christmas-World-Pack/main/docs/img/banners/good-to-know-box.svg" alt="Minecraft versions: 26.1.2, 26.2 and 26.3 Loaders: NeoForge, Fabric and Forge. NeoForge has the most complete pack. Fabric doesn't have Sophisticated Backpacks or GraveStone. Forge is the smallest (21 to 22 mods), because many of these mods aren't on Forge for 26.x Install: From the CurseForge app, pick the file for your version and loader Midwinter start: Only for new worlds. The seasons keep tur" width="100%">
