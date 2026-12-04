@@ -19,13 +19,13 @@
 
 ![Winter and Christmas](https://raw.githubusercontent.com/MyCelium-GG/Christmas-World-Pack/main/docs/img/banners/winter-and-christmas.svg)
 
-<img src="https://raw.githubusercontent.com/MyCelium-GG/Christmas-World-Pack/main/docs/img/banners/winter-and-christmas-box.svg" alt="Serene Seasons: Real seasons, and every new world starts in midwinter Snowman: Roll snowballs through the snow and build real snowmen with coal eyes, a carrot nose, a scarf, fairy lights and a Santa hat. Hit one and it throws a snowball back Christmas Presents: Wrap gifts in a present you design yourself, from the paper and ribbon to the bow, write who it is for, and unwrap it by hand Snow Under T" width="100%">
+<img src="https://raw.githubusercontent.com/MyCelium-GG/Christmas-World-Pack/main/docs/img/banners/winter-and-christmas-box.svg" alt="Serene Seasons: Real seasons, and every new world starts in midwinter Snowman: Roll snowballs through the snow and build real snowmen with coal eyes, a carrot nose, a scarf, fairy lights and a Santa hat. Hit one and it throws a snowball back Christmas Presents: Wrap gifts in a present you design yourself, from the paper and ribbon to the bow, write who it is for, and unwrap it by hand Snowy Spirit" width="100%">
 
 ![A snowman with a top hat and a red scarf in falling snow](https://raw.githubusercontent.com/MyCelium-GG/Snowman/2f55400c9300/docs/img/shots/snowman.png)
 
 ![A home worth coming back to](https://raw.githubusercontent.com/MyCelium-GG/Christmas-World-Pack/main/docs/img/banners/a-home-worth-coming-back-to.svg)
 
-<img src="https://raw.githubusercontent.com/MyCelium-GG/Christmas-World-Pack/main/docs/img/banners/a-home-worth-coming-back-to-box.svg" alt="Macaw's Furniture, Doors, Windows, Roofs and Paths: Everything a cozy cabin needs Terralith and Towns and Towers: New landscapes and villages to explore Waystones: Teleport between waystones you've found, so you always get home JourneyMap: A minimap and a full world map Sophisticated Backpacks: Room for everything you collect on the way (NeoForge)" width="100%">
+<img src="https://raw.githubusercontent.com/MyCelium-GG/Christmas-World-Pack/main/docs/img/banners/a-home-worth-coming-back-to-box.svg" alt="Macaw's Furniture, Doors, Windows, Roofs and Paths: Everything a cozy cabin needs Terralith and Towns and Towers: New landscapes and villages to explore Better Armorstands: Pose armor stands like in Bedrock, give them arms and turn them, for elves at the door or a Christmas scene by the tree Waystones: Teleport between waystones you've found, so you always get home JourneyMap: A minimap and a full" width="100%">
 
 ![Your pets for the winter](https://raw.githubusercontent.com/MyCelium-GG/Christmas-World-Pack/main/docs/img/banners/your-pets-for-the-winter.svg)
 
@@ -43,4 +43,4 @@
 
 ![Good to know](https://raw.githubusercontent.com/MyCelium-GG/Christmas-World-Pack/main/docs/img/banners/good-to-know.svg)
 
-<img src="https://raw.githubusercontent.com/MyCelium-GG/Christmas-World-Pack/main/docs/img/banners/good-to-know-box.svg" alt="Minecraft versions: 26.1.2, 26.2 and 26.3 Loaders: NeoForge, Fabric and Forge. NeoForge has the most complete pack. Fabric doesn't have Sophisticated Backpacks or GraveStone. Forge is the smallest (21 to 22 mods), because many of these mods aren't on Forge for 26.x Install: From the CurseForge app, pick the file for your version and loader Midwinter start: Only for new worlds. The seasons keep tur" width="100%">
+<img src="https://raw.githubusercontent.com/MyCelium-GG/Christmas-World-Pack/main/docs/img/banners/good-to-know-box.svg" alt="Minecraft versions: 26.1.2, 26.2 and 26.3 Loaders: NeoForge, Fabric and Forge. NeoForge has the most complete pack. Fabric doesn't have Sophisticated Backpacks or GraveStone. Forge is the smallest (22 to 23 mods), because many of these mods aren't on Forge for 26.x Install: From the CurseForge app, pick the file for your version and loader Midwinter start: Only for new worlds. The seasons keep tur" width="100%">

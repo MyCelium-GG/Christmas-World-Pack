@@ -11,6 +11,7 @@ Every new world starts in the middle of winter. Snow settles under the trees, yo
 - **Serene Seasons**: real seasons, and every new world starts in midwinter
 - **Snowman**: roll snowballs through the snow and build real snowmen with coal eyes, a carrot nose, a scarf, fairy lights and a Santa hat. Hit one and it throws a snowball back
 - **Christmas Presents**: wrap gifts in a present you design yourself, from the paper and ribbon to the bow, write who it is for, and unwrap it by hand
+- **Snowy Spirit**: sleds, gingerbread, candy canes, wreaths and Christmas lights (26.1.2, NeoForge)
 - **Snow Under Trees**: snow settles under trees, not just around them
 - **Hendrix's Better Christmas Chests**: chests in Christmas wrapping
 - **Dark Mode**: a winter look for every menu and a Christmas loading screen
@@ -25,6 +26,7 @@ Every new world starts in the middle of winter. Snow settles under the trees, yo
 
 - **Macaw's Furniture, Doors, Windows, Roofs and Paths**: everything a cozy cabin needs
 - **Terralith and Towns and Towers**: new landscapes and villages to explore
+- **Better Armorstands**: pose armor stands like in Bedrock, give them arms and turn them, for elves at the door or a Christmas scene by the tree
 - **Waystones**: teleport between waystones you've found, so you always get home
 - **JourneyMap**: a minimap and a full world map
 - **Sophisticated Backpacks**: room for everything you collect on the way (NeoForge)
@@ -59,11 +61,11 @@ Every new world starts in the middle of winter. Snow settles under the trees, yo
 ## Good to know
 
 - **Minecraft versions:** 26.1.2, 26.2 and 26.3
-- **Loaders:** NeoForge, Fabric and Forge. NeoForge has the most complete pack. Fabric doesn't have Sophisticated Backpacks or GraveStone. Forge is the smallest (21 to 22 mods), because many of these mods aren't on Forge for 26.x
+- **Loaders:** NeoForge, Fabric and Forge. NeoForge has the most complete pack. Fabric doesn't have Sophisticated Backpacks or GraveStone. Forge is the smallest (22 to 23 mods), because many of these mods aren't on Forge for 26.x
 - **Install:** from the CurseForge app, pick the file for your version and loader
 - **Midwinter start:** only for new worlds. The seasons keep turning as you play, so winter won't last forever
 - **Multiplayer:** works in singleplayer and on a server that runs the same mods
 - **MyCelium mods:** need the Mycel library, which is already included in the pack
-- **Mod list:** 40 to 46 mods on NeoForge and Fabric depending on version, see the files tab for the full list
+- **Mod list:** 41 to 49 mods on NeoForge and Fabric depending on version, see the files tab for the full list
 
 Made by MyCelium. Questions or ideas? Join the Discord.
