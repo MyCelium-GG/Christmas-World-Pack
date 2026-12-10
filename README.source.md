@@ -60,12 +60,13 @@ Every new world starts in the middle of winter. Snow settles under the trees, yo
 
 ## Good to know
 
-- **Minecraft versions:** 26.1.2, 26.2 and 26.3
+- **Minecraft versions:** 26.1.2, 26.2, 26.3 and 26.4
 - **Loaders:** NeoForge, Fabric and Forge. NeoForge has the most complete pack. Fabric doesn't have Sophisticated Backpacks or GraveStone. Forge is the smallest (22 to 23 mods), because many of these mods aren't on Forge for 26.x
+- **Minecraft 26.4:** NeoForge and Fabric for now, with 22 to 23 mods: all the MyCelium mods, JEI, Jade, Waystones, Sodium, Mouse Tweaks and more. Serene Seasons, Macaw's, Terralith, Snow Under Trees and JourneyMap have no 26.4 version yet, so there is no midwinter start on 26.4. They join as soon as they update
 - **Install:** from the CurseForge app, pick the file for your version and loader
 - **Midwinter start:** only for new worlds. The seasons keep turning as you play, so winter won't last forever
 - **Multiplayer:** works in singleplayer and on a server that runs the same mods
 - **MyCelium mods:** need the Mycel library, which is already included in the pack
-- **Mod list:** 41 to 49 mods on NeoForge and Fabric depending on version, see the files tab for the full list
+- **Mod list:** 41 to 49 mods on NeoForge and Fabric for 26.1.2 to 26.3, see the files tab for the full list
 
 Made by MyCelium. Questions or ideas? Join the Discord.

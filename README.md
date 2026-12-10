@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://www.curseforge.com/minecraft/modpacks/christmas-world-pack"><img src="https://img.shields.io/curseforge/dt/1776840?style=flat-square&logo=curseforge&logoColor=white&label=downloads&color=F16436" alt="CurseForge downloads"></a>
-  <a href="https://www.curseforge.com/minecraft/modpacks/christmas-world-pack/files"><img src="https://img.shields.io/badge/Minecraft-26.1.2%20--%2026.3-62B47A?style=flat-square" alt="Minecraft 26.1.2 to 26.3"></a>
+  <a href="https://www.curseforge.com/minecraft/modpacks/christmas-world-pack/files"><img src="https://img.shields.io/badge/Minecraft-26.1.2%20--%2026.4-62B47A?style=flat-square" alt="Minecraft 26.1.2 to 26.4"></a>
   <img src="https://img.shields.io/badge/loaders-NeoForge%2C%20Fabric%2C%20Forge-1E88E5?style=flat-square" alt="NeoForge, Fabric, Forge">
   <img src="https://img.shields.io/badge/type-modpack-8E44AD?style=flat-square" alt="Modpack">
   <a href="https://www.curseforge.com/minecraft/mc-mods/mycel"><img src="https://img.shields.io/badge/includes-Mycel-F16436?style=flat-square&logo=curseforge&logoColor=white" alt="Includes Mycel"></a>
@@ -43,4 +43,4 @@
 
 ![Good to know](docs/img/banners/good-to-know.svg)
 
-<img src="docs/img/banners/good-to-know-box.svg" alt="Minecraft versions: 26.1.2, 26.2 and 26.3 Loaders: NeoForge, Fabric and Forge. NeoForge has the most complete pack. Fabric doesn't have Sophisticated Backpacks or GraveStone. Forge is the smallest (22 to 23 mods), because many of these mods aren't on Forge for 26.x Install: From the CurseForge app, pick the file for your version and loader Midwinter start: Only for new worlds. The seasons keep tur" width="100%">
+<img src="docs/img/banners/good-to-know-box.svg" alt="Minecraft versions: 26.1.2, 26.2, 26.3 and 26.4 Loaders: NeoForge, Fabric and Forge. NeoForge has the most complete pack. Fabric doesn't have Sophisticated Backpacks or GraveStone. Forge is the smallest (22 to 23 mods), because many of these mods aren't on Forge for 26.x Minecraft 26.4: NeoForge and Fabric for now, with 22 to 23 mods: all the MyCelium mods, JEI, Jade, Waystones, Sodium, Mouse Twea" width="100%">
