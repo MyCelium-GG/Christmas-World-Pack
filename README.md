@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://www.curseforge.com/minecraft/modpacks/christmas-world-pack"><img src="https://img.shields.io/curseforge/dt/1776840?style=flat-square&logo=curseforge&logoColor=white&label=downloads&color=F16436" alt="CurseForge downloads"></a>
-  <a href="https://www.curseforge.com/minecraft/modpacks/christmas-world-pack/files"><img src="https://img.shields.io/badge/Minecraft-26.1.2%20--%2026.4-62B47A?style=flat-square" alt="Minecraft 26.1.2 to 26.4"></a>
+  <a href="https://www.curseforge.com/minecraft/modpacks/christmas-world-pack/files"><img src="https://img.shields.io/badge/Minecraft-26.1.2%20--%2026.4.1-62B47A?style=flat-square" alt="Minecraft 26.1.2 to 26.4.1"></a>
   <img src="https://img.shields.io/badge/loaders-NeoForge%2C%20Fabric%2C%20Forge-1E88E5?style=flat-square" alt="NeoForge, Fabric, Forge">
   <img src="https://img.shields.io/badge/type-modpack-8E44AD?style=flat-square" alt="Modpack">
   <a href="https://www.curseforge.com/minecraft/mc-mods/mycel"><img src="https://img.shields.io/badge/includes-Mycel-F16436?style=flat-square&logo=curseforge&logoColor=white" alt="Includes Mycel"></a>
@@ -70,11 +70,11 @@ For the mood there are AmbientSounds, Sound Physics Remastered and Particular, w
 
 Open the pack in the CurseForge app and pick the file for your Minecraft version and loader. Mycel, the library our mods need, is already inside.
 
-- **Minecraft**: 26.1.2, 26.2, 26.3 and 26.4
+- **Minecraft**: 26.1.2, 26.2, 26.3, 26.4 and 26.4.1
 - **Loaders**: NeoForge has the most complete pack. Fabric has no Sophisticated Backpacks and no GraveStone. Forge is the smallest, with 22 to 23 mods
 - **Multiplayer**: works on a server that runs the same mods
 
-On Minecraft 26.4 the pack is smaller for now (22 to 23 mods, on NeoForge and Fabric). Serene Seasons, Macaw's mods, Terralith, Snow Under Trees and JourneyMap have no 26.4 version yet, so worlds there don't start in winter.
+On Minecraft 26.4 the pack is smaller for now (23 to 24 mods, on NeoForge and Fabric; 21 on Fabric for 26.4.1, without JEI until its library MezzConfig supports 26.4.1). Serene Seasons, Macaw's mods, Terralith, Snow Under Trees and JourneyMap have no 26.4 version yet, so worlds there don't start in winter.
 
 Questions or ideas? Join the Discord.
 

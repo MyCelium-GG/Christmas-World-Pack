@@ -58,11 +58,11 @@
 
 #### Open the pack in the CurseForge app and pick the file for your Minecraft version and loader. Mycel, the library our mods need, is already inside.
 
-- **Minecraft**: 26.1.2, 26.2, 26.3 and 26.4
+- **Minecraft**: 26.1.2, 26.2, 26.3, 26.4 and 26.4.1
 - **Loaders**: NeoForge has the most complete pack. Fabric has no Sophisticated Backpacks and no GraveStone. Forge is the smallest, with 22 to 23 mods
 - **Multiplayer**: works on a server that runs the same mods
 
-#### On Minecraft 26.4 the pack is smaller for now (22 to 23 mods, on NeoForge and Fabric). Serene Seasons, Macaw's mods, Terralith, Snow Under Trees and JourneyMap have no 26.4 version yet, so worlds there don't start in winter.
+#### On Minecraft 26.4 the pack is smaller for now (23 to 24 mods, on NeoForge and Fabric; 21 on Fabric for 26.4.1, without JEI until its library MezzConfig supports 26.4.1). Serene Seasons, Macaw's mods, Terralith, Snow Under Trees and JourneyMap have no 26.4 version yet, so worlds there don't start in winter.
 
 #### Questions or ideas? Join the Discord.
 
